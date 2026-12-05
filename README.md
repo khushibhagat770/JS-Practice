@@ -1,3 +1,1 @@
-#Hello Git
-#Haggu
-#Hello Git
+JS fundamentals 
