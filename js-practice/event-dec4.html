@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color :#616161; color:aliceblue">
+    <h1>Indian heritage</h1>
+    <li id="li">
+    <h3 style="font-style: oblique;">Taj Mahal</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAT3giq7Afbau18i9ADt-lLKyFephPrv3vkIM5evsm7A&s=10" id = "Taj Mahal" alt="" width="210px">
+     <h3 style="font-style: oblique;">Red Fort</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu0B7NeD3IMj61Q4oqYM0We3ppsMn8fw-MjRskMNSNyw&s=10" id = "Red Fort" alt="" width="210px">
+    <h3 style="font-style: oblique;">Hawa Mahal</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNj3SO2SZ5oQtnx__vQQWsT8-1MOWkNh8DM39TMy_s2w&s" id = "Hawa Mahal" alt="" width="210px">
+    <h3 style="font-style: oblique;">Mysore Palace</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDVY7ijDXRCdGIt5-GCSsWYzxFxR65-Ltg5hLDFF7OwA&s=10" id = "Mysore Palace" alt="" width="210px">
+    <h3 style="font-style: oblique;">Sanchi Stupa</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1YgFrXDx1yq1S7t7lpfKKXvUoaGbiMO1kniozIvuV_Q&s=10" id = "Sanchi Stupa" alt="" width="210px">
+    <h3 style="font-style: oblique;">Ajanta Caves</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpqPozn2Tlcg9fYibICRtctjLD_JZwzOs5f6HDGfptLQ&s=10" id = "Ajanta Caves" alt="" width="210px">
+    <h3 style="font-style: oblique;">Sun Temple</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO6niu-UvI3AZX9dYfOpSy2_B9CbaAZow92rW4Vbm0NA&s=10" id = "Sun Temple" alt="" width="210px"> 
+    </li>
+</body>
+<script>
+    //type,timestamp,defaultPrevented
+    //target, toElement, srcElement, currentTarget,
+    // clientX, clientY, screenX, screenY
+    // altkey, ctrlkey, shiftkey, keyCode
+
+    document.getElementById('Hawa Mahal').onclick = function(){
+        prompt("Hawa Mahal");
+    }
+    document.getElementById('li').addEventListener('click',function(e){
+        console.log("clicked inside the tag");
+    },false)
+    document.getElementById('Taj Mahal').addEventListener('click',function(e){
+        console.log("Taj Mahal clicked");
+        e.stopPropagation()
+    },false)
+//e.stopPropagation use krne se webpage me console me upar wala clicked inside the tag nhi show hoga
+// we will do something so that when we click on the image , it will remove the image from the webpage
+    document.getElementById('Red Fort').addEventListener('click',function(e){
+        console.log("Red Fort clicked");
+        e.target.remove();
+        //e.stopPropagation();
+    },false)
+    // document.getElementById('li').addEventListener('click',function(e){
+    //     console.log(e.target.tagName);
+    //     if(e.target.tagName == 'IMG'){
+    //         console.log(e.target.id);
+    //         let removeIt = e.target.parentNode
+    //         removeIt.remove;
+    //           e.stopPropagation();
+    //     }
+    // },false)
+</script>
+</html>
